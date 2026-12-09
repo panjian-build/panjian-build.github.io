@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pan Jian's academic homepage. Master's student in Software Engineering at Nanjing University of Information Science and Technology.">
+  <title>Pan Jian's Homepage</title>
+  <style>
+    :root{--blue:#3948c3;--ink:#24292f;--max:1040px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:100px}
+    body{margin:0;background:#fff;color:var(--ink);font-family:"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;font-size:18px;line-height:1.8}
+    a{color:#334acb;text-underline-offset:3px}
+    a:hover{color:#1b308d}
+    a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+    .container{width:min(var(--max),calc(100% - 96px));margin:0 auto}
+    .header{background:#fff;border-bottom:2px solid var(--blue);position:sticky;top:0;z-index:10}
+    .nav{min-height:73px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-size:20px;font-weight:700;color:#23272b;text-decoration:none;white-space:nowrap}
+    .nav-links{display:flex;gap:30px;flex-wrap:wrap;align-items:center}
+    .nav-links a{font-size:14px;font-weight:500;text-decoration:none;color:#333}
+    .nav-links a:hover{color:var(--blue)}
+    .banner{height:300px;position:relative;background:#4a5870 url('assets/campus.jpg') center 49%/cover no-repeat;display:flex;align-items:center}
+    .banner::before{content:"";position:absolute;inset:0;background:rgba(17,25,37,.43)}
+    .banner .container{position:relative}
+    .banner h1{font-size:clamp(35px,4.4vw,58px);line-height:1.18;font-weight:600;color:#fff;margin:0;letter-spacing:-.025em}
+    .home{padding:75px 0 78px;background:white}
+    .intro{position:relative}
+    .portrait{float:right;width:158px;margin:-156px 15px 25px 36px;position:relative;z-index:1;box-shadow:0 4px 13px #0003;border:1px solid #e4e4e4;background:white}
+    .portrait img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+    h2{font-size:32px;line-height:1.3;font-weight:650;color:var(--blue);margin:0 0 21px}
+    h3{font-family:Georgia,"Times New Roman","Songti SC",serif;font-size:23px;font-weight:bold;line-height:1.35;margin:26px 0 8px;color:#23272d}
+    p{margin:0 0 13px}
+    .intro p{margin-bottom:15px}
+    .details{clear:both}
+    .education p{margin:0 0 12px}
+    .date{font-weight:500;font-variant-numeric:tabular-nums}
+    footer{background:var(--blue);color:#eeefff;text-align:center;padding:28px 0;font-size:13px;line-height:1.8}
+    footer p{margin:3px 0}
+    footer a{color:#eeefff}
+    footer a:hover{color:#fff}
+    .footer-links{margin-top:3px}
+    .credit{display:inline-block;font-size:13px;color:#eeefff;vertical-align:top}
+    .credit summary{cursor:pointer;display:inline;text-decoration:underline;text-underline-offset:3px;list-style:none}
+    .credit summary::-webkit-details-marker{display:none}
+    .credit[open]{display:block}
+    .credit p{font-size:11px;color:#e5e6fa;margin-top:6px}
+    @media(max-width:760px){
+      .container{width:calc(100% - 42px)}
+      .nav{min-height:62px;gap:13px}
+      .brand{font-size:18px}
+      .nav-links{gap:13px}
+      .nav-links a{font-size:12px}
+      .banner{height:230px}
+      .home{padding:54px 0 55px}
+      .portrait{width:128px;margin:-116px 1px 18px 20px}
+      h2{font-size:27px;max-width:65%}
+      h3{font-size:21px}
+      body{font-size:16px}
+    }
+    @media(max-width:420px){
+      .nav{flex-wrap:wrap;justify-content:flex-start;padding:11px 0;gap:7px 20px}
+      .nav-links{gap:14px}
+      .banner{height:205px}
+      .banner h1{font-size:32px;max-width:82%}
+      .home{padding-top:48px}
+      .portrait{width:107px;margin:-97px 0 15px 15px}
+      h2{font-size:25px;max-width:60%}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body id="top">
+  <header class="header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a href="#top" class="brand">Pan Jian</a>
+      <div class="nav-links">
+        <a href="#top">HOME</a>
+        <a href="#education">EDUCATION</a>
+        <a href="#research">RESEARCH</a>
+      </div>
+    </nav>
+  </header>
+  <div class="banner">
+    <div class="container"><h1>Embodied Intelligence</h1></div>
+  </div>
+  <main>
+    <section class="home" id="home" aria-labelledby="home-heading">
+      <div class="container">
+        <div class="intro">
+          <figure class="portrait"><img src="assets/profile.jpg" width="600" height="800" alt="Portrait of Pan Jian"></figure>
+          <h2 id="home-heading">Pan Jian&nbsp; | &nbsp;<span lang="zh-CN">潘健</span></h2>
+          <p>I am currently pursuing a professional master's degree in Software Engineering at Nanjing University of Information Science and Technology (NUIST). I received my bachelor's degree in Software Engineering from NUIST in 2026.</p>
+        </div>
+        <div class="details">
+          <h3>GitHub</h3>
+          <p><a href="https://github.com/panjian-build" target="_blank" rel="noopener noreferrer">panjian-build</a></p>
+
+          <h3>Email</h3>
+          <p><a href="mailto:panjian@nuist.edu.cn">panjian@nuist.edu.cn</a></p>
+
+          <section class="education" id="education" aria-labelledby="education-heading">
+            <h3 id="education-heading">Education</h3>
+            <p><span class="date">2026 – present</span>, Professional Master's Degree in Software Engineering, Nanjing University of Information Science and Technology.</p>
+            <p><span class="date">2022 – 2026</span>, Bachelor's Degree in Software Engineering, Nanjing University of Information Science and Technology.</p>
+          </section>
+
+          <section id="research" aria-labelledby="research-heading">
+            <h3 id="research-heading">Research Interests</h3>
+            <p>Embodied Intelligence, Robotic Manipulation, Vision-Language-Action (VLA) Models, World Models, and Reinforcement Learning.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+    <!-- Add publications, projects, and awards as separate sections when there are public results. -->
+  </main>
+  <footer>
+    <div class="container">
+      <p>© 2026 Pan Jian. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/panjian-build" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span aria-hidden="true"> · </span>
+        <details class="credit">
+          <summary>Photo credits</summary>
+          <p>Campus photograph: <a href="https://commons.wikimedia.org/wiki/File:%E5%8D%97%E4%BA%AC%E4%BF%A1%E6%81%AF%E5%B7%A5%E7%A8%8B%E5%A4%A7%E5%AD%A6%E9%80%B8%E5%A4%AB%E6%A5%BC.JPG">TongDY, Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> (resized and displayed as a cropped banner).</p>
+        </details>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
